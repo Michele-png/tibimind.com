@@ -1,0 +1,20 @@
+TIBI     /     MARKETING STRATEGY & SOFTWARE
+
+Catch pricing errors before launch.
+
+GOAL
+Cut launch time.
+
+INPUTS
+Media plan, approved prices and final creative files.
+
+FIRST STEP
+Rerun a past launch. Compare flagged ads with the approved files. Count review time, missed errors and false alarms.
+
+WHEN TO STOP
+Stop if review time rises or more errors slip through.
+
+WHAT TIBI BUILDS
+A list of ads to correct before launch.
+
+Michele Scalzotto  ·  michele.scalzotto@tibimind.com
