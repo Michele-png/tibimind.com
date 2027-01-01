@@ -1,0 +1,20 @@
+TIBI     /     MARKETING STRATEGY & SOFTWARE
+
+Promote the sizes people buy.
+
+GOAL
+Sell what’s in stock.
+
+INPUTS
+Stock by size, past orders, margins and returns.
+
+FIRST STEP
+Randomly split shoppers into two groups with equal budgets. Use size demand in one group. Compare category profit after ads and returns.
+
+WHEN TO STOP
+Stop if orders only shift between colours or total profit falls.
+
+WHAT TIBI BUILDS
+A shortlist of products to promote, pause or revisit.
+
+Michele Scalzotto  ·  michele.scalzotto@tibimind.com
